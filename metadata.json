@@ -1,0 +1,9 @@
+
+{
+  "name": "StyleSense AI",
+  "description": "An AI-powered fashion assistant that organizes your digital wardrobe, suggests outfits based on weather and occasions, and provides personalized style tips.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
